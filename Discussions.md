@@ -14,7 +14,4 @@ After presenting the proposed work I engaged in discussion with Lars Juhl-Jensen
 
 
 ## Day 2: Thursday, January 11th, 2018
-Today's work will be focused on figuring out whether or not mapping to UMLS-generated annotations is a violation of the license agreement. Once that is figured out, the next steps will involve choosing ontologies to use for mapping to the UMLS concept annotations.
-
-**Sources Mapped to UMLS to Generate Open SemRepRDF:**
-  * [UBERON](http://uberon.github.io/) - UBERON dbXref
+Today's work will be focused on figuring out whether or not mapping to UMLS-generated annotations is a violation of the license agreement. Specific discussions on this topic will be documented on a separate Wiki page dedicated to [licensing]([[Licensing]]). Once that is figured out, the next steps will involve choosing ontologies to use for mapping to the UMLS concept annotations. Specific discussion on this topic will also be documented on a separate Wiki page dedicated to [concept mapping]([[Concept-Mapping]]).
