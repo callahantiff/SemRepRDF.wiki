@@ -3,7 +3,7 @@
 - [ ] Identify which UMLS vocabularies/terminologies are open
 - [ ] Identify which open resources to map to SemRep concept and relation annotations
 - [ ] Finalize knowledge representation with Jin-Dong
-- [ ] Discuss strategies for packaging UMLS annotations
+- [ ] Discuss strategies for packaging code and output
 
 ## Coding
 - [ ] Write tests and verify coverage
