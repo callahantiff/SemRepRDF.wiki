@@ -1,6 +1,8 @@
 # SemRepRDF
 This Wiki documents our process of transforming the National Library of Medicine's Semantic Knowledge Representation predications into an open linked data resource. This work was developed on and presented at the 4th Annual Biomedical Linked Annotation Hackathon, held in Kashiwa Japan (January, 2018).
 
+Collaborators: 
+
 [Proposal presentation](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxsaW5rZWRhbm5vdGF0aW9uNHxneDpjNzA1NzRmOWE2NDVhMw)
 
 ## Motivation and Background
