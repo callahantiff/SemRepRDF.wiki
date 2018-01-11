@@ -16,8 +16,7 @@ We will use this year’s hackathon to complete initial work started this summer
   * Elicit feedback and ideas from hackathon attendees of ways to make SemRep annotations available to the community without violating [UMLS licensing](https://www.nlm.nih.gov/research/umls/) or [Terms and Conditions of Use](https://skr3.nlm.nih.gov/TermsAndCond.html).
   * Create an RDF version of the transformed SemRep annotations that can be made publicly available for download.
 
-
-<img src="https://github.com/callahantiff/SemRepRDF/blob/master/images/SempRep_PA_triples_v5.jpg" width="1200"> 
+![](https://github.com/callahantiff/SemRepRDF/blob/master/images/SempRep_PA_triples_v5.jpg)
 Figure 1.  Draft of proposed schema to make SemRep Predicates compatible with PubAnnotation
 
 ## Prior Work
