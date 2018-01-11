@@ -1,18 +1,10 @@
-# UMLS Licensing
-
-### [Terms and Conditions for Use of Semantic Knowledge Representation (SKR) Resources](https://skr3.nlm.nih.gov/TermsAndCond.html)
-**1. Introduction**: The following Terms and Conditions apply to the use of SKR resources. Using any SKR resource indicates the users' acceptance of the following Terms and Conditions, which apply to all SemRep and SemRep Tools components independent of format and method of acquisition. 
-
-**2. Availability**: SKR resources are available to all applicants at no charge, both within and outside the United States. 
-
-**3. Use of SKR resources**: Redistributions of SKR resources in source or binary form must include the following list of conditions in the documentation and other materials provided with the distribution.
-In any publication or distribution of all or any portion of the SKR resources: (1) the user must attribute the source of the tools as SemRep and SemRep Tools with the release number and date; (2) the user must clearly annotate within the source code any modification made to SemRep and SemRep Tools; and (3) any subsequent distribution of the program, tools, or material based on SemRep and SemRep Tools, must be accomplished within the context of an open source set of terms and conditions such as the GNU General License.
-Bugs, questions, and/or issues relating to an SKR resource should be directed to the most recent in the chain of entities that may have modified and re-distributed this code.  
-
-Users shall not assert any proprietary rights to any portion of an SKR resource, nor represent it or any part thereof to anyone as other than a United States Government product.  
-
-The name of the U.S. Department of Health and Human Services, National Institutes of Health, National Library of Medicine, and Lister Hill National Center for Biomedical Communications may not be used to endorse or promote any products derived from an SKR resource without specific prior written permission.  
-
-Neither the United States Government, the U.S. Department of Health and Human Services, the National Institutes of Health, the National Library of Medicine, the Lister Hill National Center for Biomedical Communications, nor any of their agencies, contractors, subcontractors, or employees make any warranties, expressed or implied, with respect to the SKR resources, and furthermore, they assume no liability for any party's use, or the results of such use, of any part of these tools.  
-
-These Terms and Conditions are in effect as long as the user retains any part of the SKR resources.
+## UMLS Licensing
+To ensure that we are not violating any of the Terms and Conditions specified in the [UMLS License](https://uts.nlm.nih.gov/license.html), we have decided to generate two versions of the SemRepRDF annotations:
+  1. **SemRepRDF-UMLS:** this version will generate output in compliance with the UMLS license and thus will only be available to users who have obtained a UMLS license. More details will be provided as we have them, but this resource will most likely be made available for download directly from the UMLS.
+  2. **SemRepRDF-Open:** this version will generate linked annotations using only open vocabularies, terminologies, and ontologies. This representation is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>. To ensure that we are not in violation of the UMLS license and are complying with the Semantic Knowledge Representation [Terms and of Use](https://skr3.nlm.nih.gov/TermsAndCond.html), we will do the following:
+      * Internally map all CUIs to open resource concept identifiers, thus removing any mappings to UMLS Thesaurus vocabularies that have copyright constraints. The specific resources used, including details regarding their mapping can be found on the [[Concept Mapping]] Wiki sub-page.
+      * The following documentation will be included in the repository readme, source code as well as in any output data in order to be compliant with the SemRep Terms of Use:
+        * SemRep is the original source of the predications. 
+        * Database Version; SemRep Version; Date
+        * Minor modifications to original SemRep predications include the mapping of UMLS CUIs to open resource concept identifiers.
+        * Neither the United States Government, the U.S. Department of Health and Human Services, the National Institutes of Health, the National Library of Medicine, the Lister Hill National Center for Biomedical Communications, nor any of their agencies, contractors, subcontractors, or employees make any warranties, expressed or implied, with respect to the SKR resources, and furthermore, they assume no liability for any party's use, or the results of such use, of any part of these tools.
