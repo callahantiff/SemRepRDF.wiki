@@ -1,1 +1,2 @@
 # Mapping Open Resources to UMLS Concepts
+Currently, we are reviewing each of the [UMLS Metathesaurus vocabularies](https://www.nlm.nih.gov/research/umls/sourcereleasedocs/index.html) to determine what the source license is in order to determine what we can and cannot keep for the open version of the annotations. A spreadsheet documenting each source can be found on [Google Sheets](https://docs.google.com/spreadsheets/d/1e0vx7WoTJa4HQ02jx_95kf-gC9b68X8P0hg02M3KAek/edit#gid=0).
