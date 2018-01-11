@@ -5,7 +5,7 @@ To ensure that we are not violating any of the Terms and Conditions specified in
       * Internally map all CUIs to open resource concept identifiers, thus removing any mappings to UMLS Thesaurus vocabularies that have copyright constraints. The specific resources used, including details regarding their mapping can be found on the [[Concept Mapping]] Wiki sub-page.  
 
 For both representations, the following documentation will be included in the repository readme, source code as well as in any output data in order to be compliant with the SemRep Terms of Use:
-        * SemRep is the original source of the predications. 
-        * Database Version; SemRep Version; Date
-        * Minor modifications to original SemRep predications include the mapping of UMLS CUIs to open resource concept identifiers (only for SemRepRDF-Open).
-        * Neither the United States Government, the U.S. Department of Health and Human Services, the National Institutes of Health, the National Library of Medicine, the Lister Hill National Center for Biomedical Communications, nor any of their agencies, contractors, subcontractors, or employees make any warranties, expressed or implied, with respect to the SKR resources, and furthermore, they assume no liability for any party's use, or the results of such use, of any part of these tools.
+  * SemRep is the original source of the predications. 
+  * Database Version; SemRep Version; Date
+  * Minor modifications to original SemRep predications include the mapping of UMLS CUIs to open resource concept identifiers (only for SemRepRDF-Open).
+  * Neither the United States Government, the U.S. Department of Health and Human Services, the National Institutes of Health, the National Library of Medicine, the Lister Hill National Center for Biomedical Communications, nor any of their agencies, contractors, subcontractors, or employees make any warranties, expressed or implied, with respect to the SKR resources, and furthermore, they assume no liability for any party's use, or the results of such use, of any part of these tools.
