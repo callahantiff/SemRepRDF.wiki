@@ -5,7 +5,16 @@ After presenting the proposed work I engaged in discussion with Lars Juhl-Jensen
 
 **SemRep Annotation Versions:**
   1. *Closed SemRepRDF*: UMLS-Only version containing UMLS licensed vocabularies.
-  2. *Open SemRepRDF*: An open version of the annotations that does not include any licensed vocabularies/terminologies. To create this version, we will leverage the UMLS concepts to map to other resources that are not subject to licensing restrictions. To do this I will utilize several different approaches:  
+  2. *Open SemRepRDF*: An open version of the annotations that does not include any licensed vocabularies/terminologies. To create this version, we will leverage the UMLS concepts to map to other resources that are not subject to licensing restrictions.
+
+### Goals for tomorrow:
+  1. Recruit group members
+  2. Figure out what ontologies to map to
+  3. Work with Jin-Dong to confirm knowledge representation for annotations
+
+
+## Day 2: Thursday, January 11th, 2018
+Today's work will be focused on figuring out whether or not mapping to UMLS-generated annotations is a violation of the license agreement. Once that is figured out, the next steps will involve choosing ontologies to use for mapping to the UMLS concept annotations.
 
 **Sources Mapped to UMLS to Generate Open SemRepRDF:**
   * [UBERON](http://uberon.github.io/) - UBERON dbXref
