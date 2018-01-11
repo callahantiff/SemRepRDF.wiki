@@ -2,5 +2,5 @@
 [[Home]]  
 [[To-Do List]]
 
-## BALH 4 Hackathon
+## BLAH 4 Hackathon
 [[Project Discussions]]
