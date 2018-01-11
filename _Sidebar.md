@@ -1,6 +1,6 @@
-# Project Information
+## Project Information
 [[Home]]  
 [[To-Do List]]
 
-# Hackathon
-[[]]
+## BALH 4 Hackathon
+[[Project Discussions]]
