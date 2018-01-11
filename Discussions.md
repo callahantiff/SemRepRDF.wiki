@@ -12,3 +12,9 @@ After presenting the proposed work I engaged in discussion with Lars Juhl-Jensen
 
 ## Day 2: Thursday, January 11th, 2018
 Today's work focused on figuring out whether or not mapping to UMLS-generated annotations is a violation of the license agreement. Specific discussions/findings on this topic are now documented on a separate Wiki page dedicated to [licensing]([[Licensing]]). We then shifted our focus to reviewing the licensing for each of the vocabularies imported by UMLS, with the goal of determining which we can keep for inclusion in the open version of the annotations. The next steps will involve choosing ontologies to use for mapping to the UMLS concept annotations. Specific discussion on this topic will also be documented on a separate Wiki page dedicated to [concept mapping]([[Concept-Mapping]]).
+
+
+## Day 3: Thursday, January 12th, 2018
+
+
+## Day 4: Friday, January 13th, 2018
