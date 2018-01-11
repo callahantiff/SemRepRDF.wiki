@@ -3,6 +3,6 @@
 [[To-Do List]]
 
 ## BLAH 4 Hackathon
-[[Discussions]]
-[[Licensing]]
+[[Discussions]]  
+[[Licensing]]  
 [[Concept Mapping]]
