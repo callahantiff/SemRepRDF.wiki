@@ -3,4 +3,4 @@
 [[To-Do List]]
 
 ## BLAH 4 Hackathon
-[[Project Discussions]]
+[[Discussions]]
