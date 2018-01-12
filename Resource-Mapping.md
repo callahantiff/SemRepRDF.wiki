@@ -50,7 +50,7 @@ The table below illustrates the mappings we intend to make between the UMLS reso
 <tr>
  <td> The International Classification of Diseases, Tenth Revision (ICD10)</td>
  <td> ATC,<br>ChEBI</td>
- <td> Internally mapping to external concept identifiers</td>
+ <td> Internally mapping to external concept identifiers. Will use mappings from the Jensen Lab</td>
 </tr>
 
 <tr>
@@ -100,16 +100,17 @@ The table below illustrates the mappings we intend to make between the UMLS reso
  </tr>
 
 <tr>
- <td> Semantic Knowledge Representation</td>
- <td> 2017AB - Version 1.7</td>
- <td> Not applicable</td>
+ <td> ISA</td>
+ <td> </td>
+ <td> </td>
 </tr>
 
 <tr>
- <td> Semantic Network</td>
- <td> 2017AB - Version 54</td>
- <td> Not applicable</td>
+ <td> PART_OF</td>
+ <td> </td>
+ <td> </td>
 </tr>
+
 </table> 
 
 **Acronyms:**<br>
