@@ -108,41 +108,51 @@ The table below illustrates the mappings we intend to make between the UMLS reso
 <tr>
  <td> PART_OF</td>
  <td>obo:BFO_0000050 </td>
- <td>Confident mapping</td>
+ <td>Confident mapping to part of</td>
 </tr>
 
 <tr>
  <td> PROCESS_OF</td>
- <td>obo:BFO_0000066 (occurs in)</td>
- <td>Confident mapping</td>
+ <td>obo:BFO_0000066</td>
+ <td>Confident mapping to occurs in</td>
 </tr>
 
 <tr>
  <td> TREATS</td>
- <td>obo:RO_0002606 (is substance that treats [chemicals]);<br>
-obo:RO_0002599 (capable of inhibiting or preventing pathological process [procedures])
+ <td>obo:RO_0002606;<br>
+obo:RO_0002599
  </td>
- <td>Confident mappings, but mappings must be made according to subject and object concept types</td>
+ <td>Confident mappings, but mappings must be made according to subject and object concept types. 
+<ui>
+<li>If subject is a chemical, then use <i>is substance that treats</i>. </li>
+<li>If subject is a procedure, then use <i>capable of inhibiting or preventing pathological process</i></li>
+</ui>
+</td>
 </tr>
 
 <tr>
  <td> LOCATION_OF</td>
- <td>obo:RO_0001015 (location of [continuant-continuant]);<br>
-obo:BFO_0000067 (contains process [continuant-process])
+ <td>obo:RO_0001015;<br>
+obo:BFO_0000067
  </td>
- <td>Confident mappings, but mappings must be made according to subject and object concept types</td>
+ <td>Confident mappings, but mappings must be made according to subject and object concept types. 
+<ui>
+<li>If subjects and objects are continuants, then use <i>location of</i>. </li>
+<li>If subject is a continuant and object is a occurrent, then use <i>contains process</i></li>
+</ui>
+</td>
 </tr>
 
 <tr>
  <td> INTERACTS_WITH</td>
- <td>obo:RO_0002434 (interacts with) </td>
- <td>Confident mapping</td>
+ <td>obo:RO_0002434</td>
+ <td>Confident mapping to interacts with</td>
 </tr>
 
 <tr>
  <td> PRECEDES</td>
- <td>obo:BFO_0000063 (precedes) </td>
- <td>Confident mapping</td>
+ <td>obo:BFO_0000063</td>
+ <td>Confident mapping to precedes</td>
 </tr>
 
 </table> 
