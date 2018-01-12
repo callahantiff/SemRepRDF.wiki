@@ -5,11 +5,12 @@
 - [X] Finalize knowledge representation with Jin-Dong
 - [ ] Discuss strategies for packaging code and output
 - [ ] Create mappings from Semantic Network relations to OBO ontologies 
-- [ ] Email Olivier Bodenreider or other UMLS contact to let them know our intended use when generating SemRepRDF-Open.
+- [ ] Email Olivier Bodenreider or other UMLS contact to let them know our intended use when generating SemRepRDF-Open
 
 
 ## Coding
 - [ ] Write tests and verify coverage
 - [ ] Update readme
-- [ ] Write code for using AberOWL and Bioportal APIs
+- [ ] Write code for mapping identifiers to ontologies
 - [ ] Dockerize project code
+- [ ] Ensure all code and output data include metadata that satisfies individual resource/tool Terms of Use, as described in readme
