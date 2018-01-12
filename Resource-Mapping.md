@@ -101,14 +101,48 @@ The table below illustrates the mappings we intend to make between the UMLS reso
 
 <tr>
  <td> ISA</td>
- <td> </td>
- <td> </td>
+ <td>rdfs:subClassOf </td>
+ <td>Confident mapping</td>
 </tr>
 
 <tr>
  <td> PART_OF</td>
- <td> </td>
- <td> </td>
+ <td>obo:BFO_0000050 </td>
+ <td>Confident mapping</td>
+</tr>
+
+<tr>
+ <td> PROCESS_OF</td>
+ <td>obo:BFO_0000066 (occurs in)</td>
+ <td>Confident mapping</td>
+</tr>
+
+<tr>
+ <td> TREATS</td>
+ <td>obo:RO_0002606 (is substance that treats [chemicals]);<br>
+obo:RO_0002599 (capable of inhibiting or preventing pathological process [procedures])
+ </td>
+ <td>Confident mappings, but mappings must be made according to subject and object concept types</td>
+</tr>
+
+<tr>
+ <td> LOCATION_OF</td>
+ <td>obo:RO_0001015 (location of [continuant-continuant]);<br>
+obo:BFO_0000067 (contains process [continuant-process])
+ </td>
+ <td>Confident mappings, but mappings must be made according to subject and object concept types</td>
+</tr>
+
+<tr>
+ <td> INTERACTS_WITH</td>
+ <td>obo:RO_0002434 (interacts with) </td>
+ <td>Confident mapping</td>
+</tr>
+
+<tr>
+ <td> PRECEDES</td>
+ <td>obo:BFO_0000063 (precedes) </td>
+ <td>Confident mapping</td>
 </tr>
 
 </table> 
