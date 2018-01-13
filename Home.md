@@ -17,7 +17,7 @@ Given the size (~91 million predications [subject-predicate-object]) and coverag
 Figure 1.  Draft of proposed schema to make SemRep Predicates compatible with PubAnnotation
 
 ## Prior Work
-There have been a few prior efforts aimed at converting SemRep predications into linked data, but, most of these efforts were intentionally designed to convert only small subsets of the full database. To the best of our knowledge, no existing efforts have converted the full set of predications with the intention of integrating the resulting annotations into an existing public repository.
+There have been a few prior efforts aimed at converting SemRep predications into linked data, but, most of these efforts were intentionally designed to convert only small subsets of the full database ([OMOP RDF](https://github.com/OHDSI/KnowledgeBase/tree/master/LAERTES/SemMED), [Zhang et al., 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4137727/), [Zhang et al., 2013](http://ceur-ws.org/Vol-1061/Paper6_vdos2013.pdf)). To the best of our knowledge, no existing efforts have converted the full set of predications with the intention of integrating the resulting annotations into an existing public repository.
 
 ## SemRep Project Details
 Specific information regarding SemRep is detailed below:
