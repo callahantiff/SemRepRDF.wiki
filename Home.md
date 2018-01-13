@@ -8,7 +8,7 @@ Sources of “big” biomedical data like electronic health records (EHRs), high
 
 ## Proposed Work
 Given the size (~91 million predications [subject-predicate-object]) and coverage (26.7 million citations) of SemRep, when mapped to ontologies and integrated with existing projects in PubAnnotation (especially those that include concepts not represented in the UMLS), it has great potential to be a very valuable resource to the community. 
-  * Refine, extend, and implement the schema for representing SemRep predications (including the representation of annotation source provenance and/or metadata). See Figure 1 for modified schema (01/13/18).
+  * Finalize schema for representing SemRep predications (Finalized schema shown in Figure 1 below).
   * Review UMLS licensing and Terms of Use ([Licensing](https://github.com/callahantiff/SemRepRDF/wiki/Licensing)). 
   * Identify open resources and ontologies to map to existing annotations ([UMLS Concept and Relation Mapping](https://github.com/callahantiff/SemRepRDF/wiki/UMLS-Concept-and-Relation-Mapping)).
   * Document the transformation process, including all discussions on GitHub ([Hackathon Blog](https://github.com/callahantiff/SemRepRDF/wiki/Hackathon-Blog)).
@@ -24,7 +24,7 @@ There have been a few prior efforts aimed at converting SemRep predications into
 Specific information regarding SemRep is detailed below:
   * The SemRep program is managed under the Semantic Knowledge Representation ([SKR](https://skr3.nlm.nih.gov/)) project and is maintained by research staff at the National Library of Medicine (NLM).
   * SemRep predications are generated using [MetaMap](https://metamap.nlm.nih.gov/). When building the predications, subjects and objects concepts are taken from the [UMLS Metathesaurus](https://www.nlm.nih.gov/research/umls/knowledge_sources/metathesaurus/), while relations are taken from the UMLS [Semantic Network](https://semanticnetwork.nlm.nih.gov/).
-  * We will create annotations using a downloaded version of the Semantic MEDLINE Database ([SemMedDB](https://skr3.nlm.nih.gov/SemMedDB/dbinfo.html)). Currently, the database contains over 91 million predications generated from 26.7 million PubMed citations.
+  * Annotations are stored in the Semantic MEDLINE Database ([SemMedDB](https://skr3.nlm.nih.gov/SemMedDB/dbinfo.html)).
   * An example predication (taken from the online description of [SemRep](https://semrep.nlm.nih.gov/)) is shown below:
     * **Sentence:** *We used hemofiltration to treat a patient with digoxin overdose that was complicated by refractory hyperkalemia*
     * SemRep Generated Predications:
