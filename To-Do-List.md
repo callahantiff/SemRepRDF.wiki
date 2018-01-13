@@ -3,7 +3,6 @@
 - [X] Identify which UMLS vocabularies/terminologies are open
 - [X] Identify which open resources to map to SemRep concept and relation annotations
 - [X] Finalize knowledge representation with Jin-Dong
-- [ ] Discuss strategies for packaging code and output
 - [ ] Create mappings from Semantic Network relations to OBO ontologies 
 - [ ] Email Olivier Bodenreider or other UMLS contact to let them know our intended use when generating SemRepRDF-Open
 
