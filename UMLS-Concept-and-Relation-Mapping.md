@@ -1,5 +1,5 @@
 # Mapping Open Resources to UMLS Concepts
-The goal of mapping the annotations to ontologies is to extend the expressivity and richness of the SemRep annotations. An example is shown in Figure 1 below. The gray nodes connected by the *inhibits, treats,* and *ISA* edges illustrate three annotations provided by SemRep. All other nodes and edges are those that will be added to as a result of this project.
+The goal of mapping the annotations to ontologies is to extend the expressivity and richness of the SemRep annotations. An example is shown in Figure 1 below. The gray nodes connected by the *inhibits, treats,* and *ISA* edges illustrate three annotations provided by SemRep. All other nodes and edges are those that will be added to as a result of this project. 
 
 ![](https://github.com/callahantiff/SemRepRDF/blob/master/images/SemRepRDF_Open.jpg)
 Figure 1.  Mapping open resources and ontology identifiers to SemRep concept and relation annotations
