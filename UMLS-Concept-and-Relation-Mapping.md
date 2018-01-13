@@ -4,7 +4,7 @@ The goal of mapping the annotations to ontologies is to extend the expressivity 
 ![](https://github.com/callahantiff/SemRepRDF/blob/master/images/SemRepRDF_Open.jpg)
 Figure 1.  Mapping open resources and ontology identifiers to SemRep concept and relation annotations
 
-The table below illustrates the mappings we intend to make between the UMLS resources we are including and ontologies. The second half of the table is specifically focused on the mappings between Semantic Network relations and ontologies. [Information source](https://docs.google.com/spreadsheets/d/1e0vx7WoTJa4HQ02jx_95kf-gC9b68X8P0hg02M3KAek/edit#gid=1572020146).
+The table below illustrates the mappings we intend to make between the UMLS resources we are including and ontologies. The second half of the table is specifically focused on the mappings between Semantic Network relations and ontologies. [Information source](https://docs.google.com/spreadsheets/d/1e0vx7WoTJa4HQ02jx_95kf-gC9b68X8P0hg02M3KAek/edit#gid=1572020146). Please note that the mappings from the Semantic Network Relations to the OBO ontologies is still in progress.
  
 <table>
   <tr>
