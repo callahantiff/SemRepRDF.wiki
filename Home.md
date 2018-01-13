@@ -25,10 +25,6 @@ Specific information regarding SemRep is detailed below:
   * The SemRep program is managed under the Semantic Knowledge Representation ([SKR](https://skr3.nlm.nih.gov/)) project and is maintained by research staff at the National Library of Medicine (NLM).
   * SemRep predications are generated using [MetaMap](https://metamap.nlm.nih.gov/). When building the predications, subjects and objects concepts are taken from the [UMLS Metathesaurus](https://www.nlm.nih.gov/research/umls/knowledge_sources/metathesaurus/), while relations are taken from the UMLS [Semantic Network](https://semanticnetwork.nlm.nih.gov/).
   * Annotations are stored in the Semantic MEDLINE Database ([SemMedDB](https://skr3.nlm.nih.gov/SemMedDB/dbinfo.html)).
-  * An example predication (taken from the online description of [SemRep](https://semrep.nlm.nih.gov/)) is shown below:
-    * **Sentence:** *We used hemofiltration to treat a patient with digoxin overdose that was complicated by refractory hyperkalemia*
-    * SemRep Generated Predications:
-      * Hemofiltration-TREATS-Patients 
-      * Digoxin overdose-PROCESS_OF-Patients 
-      * hyperkalemia-COMPLICATES-Digoxin overdose 
-      * Hemofiltration-TREATS(INFER)-Digoxin overdose
+  * An example predication (taken from the online description of [SemRep](https://semrep.nlm.nih.gov/)), combined with PubAnnotation, is shown below in Figure 2:
+![](https://github.com/callahantiff/SemRepRDF/blob/master/images/SemRep+PubAnnotation.jpg)
+Figure 2. Example of PubAnnotation and SemRep annotations (prior to mapping UMLS identifiers to open resources and ontologies)
