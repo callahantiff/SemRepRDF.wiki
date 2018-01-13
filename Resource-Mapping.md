@@ -155,6 +155,52 @@ obo:BFO_0000067
  <td>Confident mapping to precedes</td>
 </tr>
 
+<tr>
+ <td> PREP</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 6 predications)</td>
+</tr>
+
+<tr>
+ <td> SPEC</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 1 predications)</td>
+</tr>
+
+<tr>
+ <td> NOM</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 2 predications)</td>
+</tr>
+
+<tr>
+ <td> 258</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 1 predications)</td>
+</tr>
+
+<tr>
+ <td> 394</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 1 predications)</td>
+</tr>
+
+<tr>
+ <td> 240</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 1 predications)</td>
+</tr>
+
+<tr>
+ <td> 1176</td>
+ <td>NONE</td>
+ <td>Not including this relation (n= 2 predications)</td>
+</tr>
+
+
+
+
+
 </table> 
 
 **Acronyms:**<br>
