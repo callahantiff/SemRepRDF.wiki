@@ -8,8 +8,9 @@ Sources of “big” biomedical data like electronic health records (EHRs), high
 
 ## Proposed Work
 Given the size (~91 million predications [subject-predicate-object]) and coverage (26.7 million citations) of SemRep, when mapped to ontologies and integrated with existing projects in PubAnnotation (especially those that include concepts not represented in the UMLS), it has great potential to be a very valuable resource to the community. 
-  * Refine, extend, and implement the schema for representing SemRep predications (including the representation of annotation source provenance and/or metadata). This representation will be developed to ensure compatibility with existing PubAnnotation projects.  
-  * Use the finalized schema to generate semantically-linked SemRep annotations.
+  * Refine, extend, and implement the schema for representing SemRep predications (including the representation of annotation source provenance and/or metadata). This representation will be developed to ensure compatibility with existing PubAnnotation projects. See Figure 1 for modified schema (01/13/18).
+  * Review UMLS licensing and Terms of Use. Generate a plan to create an open version of the SemRep annotations, without violating the UMLS license agreement. 
+  * Identify open resources and ontologies to map to existing annotations.
   * Document the transformation process, including all discussions on GitHub.
   * Create an RDF version of the transformed SemRep annotations that can be made publicly available for download.
 
