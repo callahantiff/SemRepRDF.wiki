@@ -96,7 +96,7 @@ The table below illustrates the mappings we intend to make between the UMLS reso
 </tr>
 
  <tr>
- <td colspan="5"><b>RELATION ANNOTATIONS</b></td>
+ <td colspan="5"><b>RELATION ANNOTATIONS (n= 68)</b></td>
  </tr>
 
 <tr>
@@ -108,13 +108,13 @@ The table below illustrates the mappings we intend to make between the UMLS reso
 <tr>
  <td> PART_OF</td>
  <td>obo:BFO_0000050 </td>
- <td>Confident mapping to part of</td>
+ <td>Confident mapping to <i>part of</i></td>
 </tr>
 
 <tr>
  <td> PROCESS_OF</td>
  <td>obo:BFO_0000066</td>
- <td>Confident mapping to occurs in</td>
+ <td>Confident mapping to <i>occurs in</i></td>
 </tr>
 
 <tr>
@@ -146,13 +146,13 @@ obo:BFO_0000067
 <tr>
  <td> INTERACTS_WITH</td>
  <td>obo:RO_0002434</td>
- <td>Confident mapping to interacts with</td>
+ <td>Confident mapping to <i>interacts with</i></td>
 </tr>
 
 <tr>
  <td> PRECEDES</td>
  <td>obo:BFO_0000063</td>
- <td>Confident mapping to precedes</td>
+ <td>Confident mapping to <i>precedes</i></td>
 </tr>
 
 <tr>
