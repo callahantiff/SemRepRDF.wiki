@@ -11,7 +11,7 @@ To ensure that we are not violating any of the Terms and Conditions specified in
   2. The open SemRepRDF version has been generated in such a way that all annotated concept identifiers come only from terminologies, vocabularies, and ontologies with open license agreements. 
 
 To ensure that we are not in violation of the UMLS license and are complying with the Semantic Knowledge Representation [Terms and of Use](https://skr3.nlm.nih.gov/TermsAndCond.html), we will do the following:
-      * Internally map all CUIs to open resource concept identifiers, thus removing any mappings to UMLS Thesaurus vocabularies that have copyright constraints. The specific resources used, including details regarding their mapping can be found on the [[UMLS-Concept-and-Relation-Mapping]] Wiki sub-page.
+      * Internally map all CUIs to open resource concept identifiers, thus removing any mappings to UMLS Thesaurus vocabularies that have copyright constraints. The specific resources used, including details regarding their mapping can be found on the [UMLS Concept and Relation Mapping]([[UMLS-Concept-and-Relation-Mapping]]) Wiki sub-page.
 
 
  ### SemRepRDF-Open Resources and Tools
