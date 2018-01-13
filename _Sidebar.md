@@ -4,4 +4,4 @@
 ## BLAH 4 Hackathon
 [[Hackathon-Blog]]  
 [[Licensing]]  
-[[Resource Mapping]]
+[[UMLS Concept and Relation Mapping]]
