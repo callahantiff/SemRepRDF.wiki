@@ -1,5 +1,5 @@
 # Mapping Open Resources to UMLS Concepts
-The table below illustrates the mappings we intend to make between the UMLS resources we are including and ontologies. The second half of the table is specifically focused on the mappings between Semantic Network relations and ontologies.
+The table below illustrates the mappings we intend to make between the UMLS resources we are including and ontologies. The second half of the table is specifically focused on the mappings between Semantic Network relations and ontologies. [Information source](https://docs.google.com/spreadsheets/d/1B1GV1GZUQbpuXlD0DlQnFkb_STJP__9q8qP38VgDAjY/edit#gid=0).
  
 <table>
   <tr>
