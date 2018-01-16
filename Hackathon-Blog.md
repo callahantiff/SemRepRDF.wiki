@@ -7,7 +7,7 @@ After presenting the proposed work I engaged in discussion with Lars Juhl-Jensen
 
 **SemRep Annotation Versions:**
   1. *SemRepRDF-UMLS*: UMLS-Only version containing UMLS licensed vocabularies.
-  2. *SemRepRDF-LOD*: A linked open version of the annotations that does not include any licensed vocabularies/terminologies. To create this version, we will leverage the UMLS concepts to map to other resources that are not subject to licensing restrictions.
+  2. *SemRepRDF-LOD*: A Linked Open Data (LOD) version of the annotations that does not include any licensed vocabularies/terminologies. To create this version, we will leverage the UMLS concepts to map to other resources that are not subject to licensing restrictions.
 
 ***
 
