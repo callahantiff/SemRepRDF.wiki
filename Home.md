@@ -1,5 +1,5 @@
 # SemRepRDF
-Documenting the transformation of the National Library of Medicine's Semantic Knowledge Representation predications into an open linked data resource. This work was developed as part of the 4th Annual Biomedical Linked Annotation Hackathon ([BLAH4](http://blah4.linkedannotation.org/home)), held in Kashiwa Japan (January, 2018).
+Here, we document the transformation of the National Library of Medicine's Semantic Knowledge Representation predications into RDF. This work was developed as part of the 4th Annual Biomedical Linked Annotation Hackathon ([BLAH4](http://blah4.linkedannotation.org/home)), held in Kashiwa Japan (January, 2018).
 
 [Proposal presentation](https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxsaW5rZWRhbm5vdGF0aW9uNHxneDpjNzA1NzRmOWE2NDVhMw)
 
