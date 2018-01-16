@@ -8,15 +8,15 @@ The [UMLS license agreement](https://uts.nlm.nih.gov/license.html) has two point
 ### Modified Plan Given Licensing Restrictions
 To ensure that we are not violating any of the Terms and Conditions specified in the [UMLS License](https://uts.nlm.nih.gov/license.html), we have decided to generate two versions of the SemRepRDF annotations:
   1. The SemRep representation uses concepts that are part of the UMLS Metathesaurus and are thus subject to the [UMLS license agreement](https://uts.nlm.nih.gov/license.html).
-  2. The open SemRepRDF version has been generated in such a way that all annotated concept identifiers come only from terminologies, vocabularies, and ontologies with open license agreements. 
+  2. The SemRepRDF-LOD version has been generated in such a way that all annotated concept identifiers come only from terminologies, vocabularies, and ontologies with open license agreements. 
 
 To ensure that we are not in violation of the UMLS license and are complying with the Semantic Knowledge Representation [Terms and of Use](https://skr3.nlm.nih.gov/TermsAndCond.html), we will do the following:
       * Internally map all CUIs to open resource concept identifiers, thus removing any mappings to UMLS Thesaurus vocabularies that have copyright constraints. The specific resources used, including details regarding their mapping can be found on the [UMLS Concept and Relation Mapping](https://github.com/callahantiff/SemRepRDF/wiki/UMLS-Concept-and-Relation-Mapping) Wiki sub-page.
 
 
- ### SemRepRDF-Open Resources and Tools
+ ### SemRepRDF-LOD Resources and Tools
  
- Table of UMLS Metathesaurus vocabularies and NLM tools used when generating SemRepRDF-Open.  
+ Table of UMLS Metathesaurus vocabularies and NLM tools used when generating SemRepRDF-LOD.  
 <table>
   <tr>
    <td><b>Source</b></td>
@@ -165,4 +165,4 @@ administrative purposes eg. health records management.</td>
 </tr>
 </table> 
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a><br>This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>. Minor modifications to the original SemRep predications include the mapping of UMLS CUIs to open resource concept identifiers.  
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a><br>This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
