@@ -12,4 +12,5 @@
 - [ ] Explore [D2R Server](http://d2rq.org/d2r-server)
 - [ ] Write code for mapping identifiers to ontologies
 - [ ] Dockerize project code
+- [ ] Figure out where to host independent version of SemRepRDF-LOD
 - [ ] Ensure all code and output data include metadata that satisfies individual resource/tool Terms of Use, as described in readme
