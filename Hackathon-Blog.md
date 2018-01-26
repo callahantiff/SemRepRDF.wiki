@@ -30,3 +30,8 @@ We will use the PubAnnotation built-in functionality to convert the JSON files t
 
 ## Day 4: Saturday, January 13th, 2018
 Today we worked on mapping the 68 Semantic Network relations used in the SemRep predications to relations from ontologies (specifically, we focused on trying to leverage the [Relations Ontology (RO)](http://obofoundry.org/ontology/ro.html) and the [Basic Formal Ontology (BFO)](http://www.obofoundry.org/ontology/bfo.html)). We quickly realized that not all of the Semantic Network relations (e.g. *different_than, higher_than, lower_than) made sense to map to the RO or BFO. Specific details on the mapping can be found on the [Resource Mapping]([[UMLS-Concept-and-Relation-Mapping]]) Wiki page. The mapping task is one that is very important and may require several iterations to complete. Before finalizing the mapping, we will meet with an ontologist who will verify the relation mappings we have had created.
+
+***
+
+## Friday, January 26th, 2018  
+Improving the ability to identify biological relationships that are not simply DNA->RNA->Protein relationships. E.g. Bcr-Abl kinase. Using NLP it would be helpful to build a tool that could identify key terms that would allow additional/separate investigation of signaling, lipid, or carbohydrate mediated biological processes. Terms to query would include "kinase" "phosphatase" "tyrosine/serine/threonine" "lipid" "steroid" "glycan" "glycoprotein" "glycolipid". To identify nontranscriptionally or central dogmatic regulated genes/processes/diseases.
