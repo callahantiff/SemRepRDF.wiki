@@ -2,6 +2,6 @@
 [[Home]]  
 [[To-Do List]]
 ## BLAH 4 Hackathon
-[[Hackathon-Blog]]  
+[[Project-Blog]]  
 [[Licensing]]  
 [[UMLS Concept and Relation Mapping]]
